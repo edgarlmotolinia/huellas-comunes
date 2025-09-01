@@ -1,0 +1,19 @@
+{
+  "name": "josecarlosedgar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build:data": "node scripts/build-revistas.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "fast-glob": "^3.3.3",
+    "js-yaml": "^4.1.0"
+  },
+  "dependencies": {
+    "fuse.js": "^7.1.0"
+  }
+}

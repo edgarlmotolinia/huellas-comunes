@@ -1,0 +1,13 @@
+items:
+  - title: Noticia 1
+    excerpt: Puro natael cano
+    image: /static/uploads/485160420_2146665612458848_111729965873697985_n.jpg
+    link: https://www.youtube.com/watch?v=xGI3ky4kLwE&list=RD_ShjDZUKDxo&index=2
+  - title: Noticia 2
+    excerpt: Esta es una noticia
+    image: /static/uploads/464384381_2047307359061341_8538751823125467564_n.jpg
+    link: https://www.youtube.com/watch?v=zWk4qfImOVY&list=RD_ShjDZUKDxo&index=6
+  - title: noticia 3
+    excerpt: esto es noticia
+    link: https://www.facebook.com/paulalcantarmx
+    image: /static/uploads/mexico_location_map.svg.png

@@ -1,0 +1,26 @@
+[
+  {
+    "year": 2025,
+    "volume": 1,
+    "number": 1,
+    "title": "Título de la edición",
+    "issuePdf": "/static/uploads/mi-edicion.pdf",
+    "articles": [
+      {
+        "order": 1,
+        "title": "Mi primer artículo",
+        "author": {
+          "name": "Autor Ejemplo",
+          "email": "autor@ejemplo.com",
+          "social": "https://twitter.com/autor"
+        },
+        "abstract": "Resumen cortito…",
+        "pdf": "/static/uploads/art1.pdf",
+        "storymap": "",
+        "keywords": ["clave1","clave2"],
+        "pages": 12,
+        "doi": "10.xxxx/ejemplo"
+      }
+    ]
+  }
+]

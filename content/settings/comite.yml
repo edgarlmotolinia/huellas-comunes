@@ -1,0 +1,19 @@
+members:
+  - name: Jacques Cousteau
+    role: editor
+    photo: /static/uploads/464384381_2047307359061341_8538751823125467564_n.jpg
+    bio: una verga pa todo
+    email: edgar_motolinia@hotmail.com
+    social: https://www.facebook.com/guerrerotezonca
+  - name: Jose carlos
+    role: Editor
+    photo: /static/uploads/485160420_2146665612458848_111729965873697985_n.jpg
+    bio: También una verga pa todo
+    email: josecarlos@gmail.com
+    social: https://www.facebook.com/carlos.reyes.684260
+  - name: Bere
+    role: Una riata
+    photo: /static/uploads/mexico_location_map.svg.png
+    bio: Bla bla bla
+    email: bere@gmail.com
+    social: https://www.facebook.com/paulalcantarmx

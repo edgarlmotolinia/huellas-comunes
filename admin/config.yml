@@ -1,0 +1,221 @@
+  backend:
+    name: github
+    repo: TU_USUARIO/TU_REPO
+    branch: main
+    base_url: https://cms-auth.TU-DOMINIO
+    auth_endpoint: /auth
+
+  media_folder: "static/uploads"
+  public_folder: "/uploads"
+
+
+
+  collections:
+
+
+
+
+    ### NAVBAR
+    - name: "navbar"
+      label: "Navbar"
+      files:
+        - label: "Redes sociales del Navbar"
+          name: "navbar"
+          file: "content/settings/navbar.yml"
+          fields:
+            - { label: "Facebook URL",   name: "facebook",  widget: "string", required: false }
+            - { label: "Instagram URL",  name: "instagram", widget: "string", required: false }
+            - { label: "X (Twitter) URL",name: "twitter",   widget: "string", required: false }
+            - { label: "TikTok URL",     name: "tiktok",    widget: "string", required: false }
+
+    ### FOOTER
+    - name: "footer"
+      label: "Footer"
+      files:
+        - label: "Datos de pie de página"
+          name: "footer"
+          file: "content/settings/footer.yml"
+          fields:
+            - { label: "Logo (200×50 px)",      name: "logo",      widget: "image",  required: false }
+            - { label: "Texto alternativo",     name: "logo_text", widget: "string", required: false, default: "Huellas Comunes" }
+            - { label: "Dirección",             name: "address",   widget: "string" }
+            - { label: "Teléfono",              name: "phone",     widget: "string" }
+            - { label: "Correo",                name: "email",     widget: "string" }
+            - { label: "Copyright",             name: "copyright", widget: "string" }
+            - { label: "Facebook URL",          name: "facebook",  widget: "string", required: false }
+            - { label: "Instagram URL",         name: "instagram", widget: "string", required: false }
+            - { label: "X (Twitter) URL",       name: "twitter",   widget: "string", required: false }
+            - { label: "TikTok URL",            name: "tiktok",    widget: "string", required: false }
+
+    ### INICIO – Secciones editables
+    - name: "home"
+      label: "Inicio"
+      files:
+        - label: "Hero principal"
+          name: "section1"
+          file: "content/home/section1.yml"
+          fields:
+            - { label: "Imagen de fondo (1200×600)", name: "image",    widget: "image" }
+            - { label: "Título principal",           name: "title",    widget: "string" }
+            - { label: "Subtítulo",                  name: "subtitle", widget: "string", required: false }
+        - label: "Novedades (hasta 3)"
+          name: "novedades"
+          file: "content/home/novedades.yml"
+          fields:
+            - label: "Items"
+              name: "items"
+              widget: "list"
+              max: 3
+              fields:
+                - { label: "Título",   name: "title",   widget: "string" }
+                - { label: "Extracto", name: "excerpt", widget: "text" }
+                - { label: "Imagen",   name: "image",   widget: "image" }
+                - { label: "Enlace",   name: "link",    widget: "string" }
+        - label: "Patrocinadores"
+          name: "sponsors"
+          file: "content/home/sponsors.yml"
+          fields:
+            - label: "Items"
+              name: "items"
+              widget: "list"
+              fields:
+                - { label: "Logo",   name: "logo",  widget: "image" }
+                - { label: "Enlace", name: "link",  widget: "string" }
+
+    ### COMITÉ
+    - name: "comite"
+      label: "Comité"
+      files:
+        - label: "Miembros del comité"
+          name: "comite"
+          file: "content/settings/comite.yml"
+          fields:
+            - label: "Miembros"
+              name: "members"
+              widget: "list"
+              fields:
+                - { label: "Nombre", name: "name",   widget: "string" }
+                - { label: "Rol",    name: "role",   widget: "string" }
+                - { label: "Foto",   name: "photo",  widget: "image" }
+                - { label: "Bio",    name: "bio",    widget: "text" }
+                - { label: "Correo", name: "email",  widget: "string" }
+                - { label: "Red social (URL)", name: "social", widget: "string", required: false }
+
+
+    ### SOBRE NOSOTROS
+    - name: "about"
+      label: "Sobre Nosotros"
+      files:
+        - label: "Sobre Nosotros"
+          name: "about"
+          file: "content/settings/about.yml"
+          fields:
+            - { label: "Título", name: "title", widget: "string" }
+            - { label: "Cuerpo", name: "body", widget: "markdown" }
+
+
+
+
+
+    ### CONVOCATORIA
+    - name: "convocatoria"
+      label: "Convocatoria"
+      files:
+        - label: "Texto Convocatoria"
+          name: "convocatoria_texto"
+          file: "content/settings/convocatoria.yml"
+          fields:
+            - { label: "Título", name: "title", widget: "string" }
+            - { label: "Cuerpo", name: "body",  widget: "markdown" }
+
+  
+
+    ### ARTÍCULOS (ediciones con hasta 10 artículos)
+    - name: "articulos"
+      label: "Artículos"
+      folder: "content/articulos"
+      create: true
+      slug: "{{year}}-V{{volume}}-N{{number}}"
+      fields:
+        # Metadatos de la edición completa
+        - { label: "Año",                name: "year",       widget: "number" }
+        - { label: "Volumen",            name: "volume",     widget: "number" }
+        - { label: "Número",             name: "number",     widget: "number" }
+        - { label: "Título de la edición", name: "title",    widget: "string" }
+        - { label: "Fecha de publicación", name: "date",     widget: "datetime" }
+        - label: "PDF de la edición completa"
+          name:  "issuePdf"
+          widget: "file"
+          required: false
+          hint: "Sube aquí el PDF completo de la edición."
+          
+
+
+        - label: "Editores"
+          name:  "editors"
+          widget: "list"
+          field:
+            label:  "Editor"
+            name:   "editor"
+            widget: "string"
+        - { label: "ISSN",               name: "issn",      widget: "string", required: false }
+        - { label: "Editorial / Publisher", name: "publisher", widget: "string", required: false }
+        - { label: "Idioma",             name: "language",  widget: "string", required: false }
+        - { label: "DOI de la edición",  name: "doi",       widget: "string", required: false }
+        - { label: "Páginas totales (edición)", name: "pages", widget: "number", required: false }
+        - { label: "Resumen general",    name: "summaryEdition", widget: "text", required: false }
+
+        # Lista de artículos (hasta 10)
+        - label: "Artículos"
+          name:  "articles"
+          widget: "list"
+          max:    10
+          fields:
+            - { label: "Orden",          name: "order",      widget: "number" }
+            - { label: "Título del artículo", name: "title", widget: "string" }
+            - label: "Autor"
+              name:  "author"
+              widget: "object"
+              fields:
+                - { label: "Nombre",      name: "name",    widget: "string" }
+                - { label: "Email",       name: "email",   widget: "string" }
+                - { label: "ORCID",       name: "orcid",   widget: "string", required: false }
+                - { label: "Red social",  name: "social",  widget: "string", required: false }
+            - { label: "Resumen",        name: "abstract",     widget: "text" }
+            - label: "Texto completo"
+              name: "body"
+              widget: "markdown"
+              required: false
+            - { label: "Páginas totales (artículo)", name: "pages", widget: "number" }
+            - { label: "DOI del artículo", name: "doiArticle", widget: "string", required: false }
+
+            # Campo multimedia unificado (fijo: 1 elemento; cualquier plataforma)
+            - label: "Multimedia"
+              name: "media"
+              widget: "object"
+              collapsed: false
+              fields:
+                - label: "Tipo (opcional: YouTube, StoryMap, Vimeo, Podcast, etc.)"
+                  name: "type"
+                  widget: "string"
+                  required: false
+                - label: "URL"
+                  name: "url"
+                  widget: "string"
+                  hint: "Pega cualquier enlace público (YouTube, ArcGIS StoryMaps, Vimeo, SoundCloud, etc.)"
+                  pattern:
+                    - "^(https?:\\/\\/[^\\s]+)$"
+                    - "Introduce un enlace válido (con http/https)"
+
+            - label: "Palabras clave"
+              name: "keywords"
+              widget: "list"
+              field:
+                label: "Keyword"
+                name: "keyword"
+                widget: "string"
+
+
+
+
+

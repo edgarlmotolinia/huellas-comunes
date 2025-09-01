@@ -1,0 +1,62 @@
+<style>
+/* Sombra/subrayado para la pestaña activa del navbar */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:focus {
+    border-bottom: 3px solid #d5a104;
+    color: #83dedc !important;
+    background: transparent;
+    transition: border-bottom 0.2s, color 0.2s;
+}
+</style>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand" id="navbar-logo" href="index.html">Huellas Comunes</a>
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <!-- Menú principal -->
+      <ul class="navbar-nav ms-auto me-3">
+        <li class="nav-item"><a class="nav-link " href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link " href="comite.html">Comité</a></li>
+        <li class="nav-item"><a class="nav-link " href="about.html">Sobre nosotros</a></li>
+        <li class="nav-item"><a class="nav-link " href="convocatoria.html">Convocatoria</a></li>
+        <li class="nav-item"><a class="nav-link " href="articulos.html">Artículos</a></li>
+      </ul>
+
+      <!-- Íconos de redes sociales -->
+      <ul id="navbar-socials" class="navbar-nav flex-row">
+        <li class="nav-item me-3" data-key="instagram">
+          <a class="nav-link" href="#" target="_blank" rel="noopener" aria-label="Instagram">
+            <i class="fab fa-instagram fa-lg"></i>
+          </a>
+        </li>
+        <li class="nav-item me-3" data-key="facebook">
+          <a class="nav-link" href="#" target="_blank" rel="noopener" aria-label="Facebook">
+            <i class="fab fa-facebook-f fa-lg"></i>
+          </a>
+        </li>
+        <li class="nav-item me-3" data-key="twitter">
+          <a class="nav-link" href="#" target="_blank" rel="noopener" aria-label="X">
+            <i class="fab fa-x fa-lg"></i>
+          </a>
+        </li>
+        <li class="nav-item" data-key="tiktok">
+          <a class="nav-link" href="#" target="_blank" rel="noopener" aria-label="TikTok">
+            <i class="fab fa-tiktok fa-lg"></i>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
